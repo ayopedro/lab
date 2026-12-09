@@ -99,3 +99,9 @@ if [ -f '/Users/xxdr0/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/xxdr0/goo
 
 # The next line enables shell command completion for gcloud.
 if [ -f '/Users/xxdr0/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/xxdr0/google-cloud-sdk/completion.zsh.inc'; fi
+
+# opencode
+export PATH=/Users/xxdr0/.opencode/bin:$PATH
+
+# Added by Antigravity IDE
+export PATH="/Users/xxdr0/.antigravity-ide/antigravity-ide/bin:$PATH"
